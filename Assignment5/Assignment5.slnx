@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CallingApp/CallingApp.csproj" />
+  <Project Path="Lib/Lib.csproj" />
+</Solution>
